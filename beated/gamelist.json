@@ -7,6 +7,20 @@
   "relYear": 2018
  },
  {
+  "title": "Alan Wake",
+  "dates": [],
+  "rating": "3",
+  "steamId": "https://cdn.cloudflare.steamstatic.com/steam/apps/108710/capsule_231x87.jpg",
+  "relYear": 2012
+ },
+ {
+  "title": "Alan Wakes American Nightmare",
+  "dates": [],
+  "rating": "3",
+  "steamId": "https://cdn.cloudflare.steamstatic.com/steam/apps/202750/capsule_231x87.jpg",
+  "relYear": 2012
+ },
+ {
   "title": "Alien Isolation",
   "dates": [],
   "rating": "4",
@@ -710,6 +724,13 @@
   "relYear": 2022
  },
  {
+  "title": "Deus Ex",
+  "dates": [],
+  "rating": "4",
+  "steamId": "https://cdn.cloudflare.steamstatic.com/steam/apps/6910/capsule_231x87.jpg",
+  "relYear": 2000
+ },
+ {
   "title": "Die Hard Nakatomi Plaza",
   "dates": [],
   "rating": "3",
@@ -1335,6 +1356,13 @@
   "relYear": 2016
  },
  {
+  "title": "Lethe Ep1",
+  "dates": [],
+  "rating": "3",
+  "steamId": "https://cdn.cloudflare.steamstatic.com/steam/apps/407780/capsule_231x87.jpg",
+  "relYear": 2016
+ },
+ {
   "title": "Little Nightmares 2 Enhanced Edition",
   "dates": [],
   "rating": "3",
@@ -1508,6 +1536,13 @@
   "rating": "4",
   "steamId": "https://cdn.cloudflare.steamstatic.com/steam/apps/12160/capsule_231x87.jpg",
   "relYear": 2003
+ },
+ {
+  "title": "Midnight Club 3 Remix",
+  "dates": [],
+  "rating": "5",
+  "steamId": "picz/mc3remix.jpg",
+  "relYear": 2005
  },
  {
   "title": "Mirrors Edge",
@@ -1841,6 +1876,11 @@
   "relYear": 2005
  },
  {
+  "title": "Pumpkin Jack",
+  "dates": [],
+  "relYear": 2020
+ },
+ {
   "title": "Quake",
   "dates": [],
   "rating": "4",
@@ -2028,6 +2068,13 @@
   "rating": "3",
   "steamId": "https://cdn.cloudflare.steamstatic.com/steam/apps/9010/capsule_231x87.jpg",
   "relYear": 2001
+ },
+ {
+  "title": "Robocop Rogue City",
+  "dates": [],
+  "rating": "3",
+  "steamId": "https://cdn.cloudflare.steamstatic.com/steam/apps/1681430/capsule_231x87.jpg",
+  "relYear": 2023
  },
  {
   "title": "Scarface",
