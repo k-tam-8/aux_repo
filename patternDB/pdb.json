@@ -1,113 +1,113 @@
 [
- {
-  "name": "H254E",
-  "webName": "Herbert menő bulldog mintás felnőtt bokazokni",
-  "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-men-bulldog-mintas-felntt-bokazokni-64147",
-  "manufactured": "2026.11",
-  "color": "fekete",
-  "needle": "168", 
-  "visual": "H254ELT", 
-  "note": ""
-  "tag": [
-    "kutya",
-    "bulldog",
-    "állat",
-    "fiús",
-    "menő"
-  ]
- },
- {
-  "name": "H255E",
-  "webName": "Herbert túrázó mackó mintás felnőtt bokazokni",
-  "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-turazo-macko-mintas-felntt-bokazokni-64150",
-  "manufactured": "2026.11",
-  "color": "zöld",
-  "needle": "168", 
-  "visual": "H254ELT", 
-  "note": ""
-  "tag": [
-    "medve",
-    "túra",
-    "állat",
-    "fiús"
-  ]
- },
- {
-  "name": "H257E",
-  "webName": "Herbert gamer mintás felnőtt bokazokni",
-  "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-gamer-mintas-felntt-bokazokni-64216",
-  "manufactured": "2026.11",
-  "color": "fekete",
-  "needle": "168", 
-  "visual": "H257ELT", 
-  "note": ""
-  "tag": [
-    "gamer",
-    "playstation",
-    "fiús",
-    "neon"
-  ]
- },
-   {
-  "name": "H259E",
-  "webName": "Herbert koponya mintás felnőtt bokazokni",
-  "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-koponya-mintas-felntt-bokazokni-64210",
-  "manufactured": "2026.11",
-  "color": "fekete",
-  "needle": "168", 
-  "visual": "H257ELT", 
-  "note": ""
-  "tag": [
-    "koponya",
-    "fiús",
-    "neon"
-  ]
- },
   {
-  "name": "H260E",
-  "webName": "Herbert game on mintás felnőtt bokazokni",
-  "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-game-on-mintas-felntt-bokazokni-64221",
-  "manufactured": "2026.11",
-  "color": "fekete",
-  "needle": "168", 
-  "visual": "H257ELT", 
-  "note": ""
-  "tag": [
-    "gamer",
-    "fiús",
-    "neon"
-  ]
- },
-{
-  "name": "H510L",
-  "webName": "Herbert yorkie mintás felnőtt bokazokni",
-  "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/noi-bokazokni-656/herbert-yorkie-mintas-felntt-bokazokni-63511",
-  "manufactured": "2026.10",
-  "color": "drapp",
-  "needle": "156", 
-  "visual": "H510LLT", 
-  "note": ""
-  "tag": [
-    "állat",
-    "lányos",
-    "yorkshire",
-    "kutya"
-  ]
- },
-{
-  "name": "H514L",
-  "webName": "Herbert tacskó mintás felnőtt bokazokni",
-  "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/noi-bokazokni-656/herbert-tacsko-mintas-felntt-bokazokni-63598",
-  "manufactured": "2026.10",
-  "color": "sötétkék",
-  "needle": "156", 
-  "visual": "H514LLT", 
-  "note": ""
-  "tag": [
-    "állat",
-    "lányos",
-    "tacskó",
-    "kutya"
-  ]
- }
+    "name": "H254E",
+    "webName": "Herbert menő bulldog mintás felnőtt bokazokni",
+    "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-men-bulldog-mintas-felntt-bokazokni-64147",
+    "manufactured": "2026.11",
+    "color": "fekete",
+    "needle": "168",
+    "visual": "H254ELT",
+    "note": "",
+    "tag": [
+      "kutya",
+      "bulldog",
+      "állat",
+      "fiús",
+      "menő"
+    ]
+  },
+  {
+    "name": "H255E",
+    "webName": "Herbert túrázó mackó mintás felnőtt bokazokni",
+    "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-turazo-macko-mintas-felntt-bokazokni-64150",
+    "manufactured": "2026.11",
+    "color": "zöld",
+    "needle": "168",
+    "visual": "H254ELT",
+    "note": "",
+    "tag": [
+      "medve",
+      "túra",
+      "állat",
+      "fiús"
+    ]
+  },
+  {
+    "name": "H257E",
+    "webName": "Herbert gamer mintás felnőtt bokazokni",
+    "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-gamer-mintas-felntt-bokazokni-64216",
+    "manufactured": "2026.11",
+    "color": "fekete",
+    "needle": "168",
+    "visual": "H257ELT",
+    "note": "",
+    "tag": [
+      "gamer",
+      "playstation",
+      "fiús",
+      "neon"
+    ]
+  },
+  {
+    "name": "H259E",
+    "webName": "Herbert koponya mintás felnőtt bokazokni",
+    "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-koponya-mintas-felntt-bokazokni-64210",
+    "manufactured": "2026.11",
+    "color": "fekete",
+    "needle": "168",
+    "visual": "H257ELT",
+    "note": "",
+    "tag": [
+      "koponya",
+      "fiús",
+      "neon"
+    ]
+  },
+  {
+    "name": "H260E",
+    "webName": "Herbert game on mintás felnőtt bokazokni",
+    "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/ferfi-bokazokni-653/herbert-game-on-mintas-felntt-bokazokni-64221",
+    "manufactured": "2026.11",
+    "color": "fekete",
+    "needle": "168",
+    "visual": "H257ELT",
+    "note": "",
+    "tag": [
+      "gamer",
+      "fiús",
+      "neon"
+    ]
+  },
+  {
+    "name": "H510L",
+    "webName": "Herbert yorkie mintás felnőtt bokazokni",
+    "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/noi-bokazokni-656/herbert-yorkie-mintas-felntt-bokazokni-63511",
+    "manufactured": "2026.10",
+    "color": "drapp",
+    "needle": "156",
+    "visual": "H510LLT",
+    "note": "",
+    "tag": [
+      "állat",
+      "lányos",
+      "yorkshire",
+      "kutya"
+    ]
+  },
+  {
+    "name": "H514L",
+    "webName": "Herbert tacskó mintás felnőtt bokazokni",
+    "webLink": "https://herbertshop.com/noi-ferfi-zokni-96/felnott-pamut-zokni-135/klasszik-zokni-947/felnott-boka-zoknik-157/noi-bokazokni-656/herbert-tacsko-mintas-felntt-bokazokni-63598",
+    "manufactured": "2026.10",
+    "color": "sötétkék",
+    "needle": "156",
+    "visual": "H514LLT",
+    "note": "",
+    "tag": [
+      "állat",
+      "lányos",
+      "tacskó",
+      "kutya"
+    ]
+  }
 ]
